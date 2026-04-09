@@ -1,0 +1,734 @@
+
+{
+    "text": " Birthday is the best time of the year! Dearest Purushotam, here is wishing you a very happy birthday. May this day bring all the joys in your life. May God shower the choicest blessings on you today. Wishing you a year full of good health and wealth. On behalf of PUCSD, we, here is a special offer for you today. Enroll for a two-month AI course today and avail around 25% discount on the fees. Keep learning. Stay blessed.",
+    "segments": [
+        {
+            "id": 0,
+            "seek": 0,
+            "start": 0.0,
+            "end": 2.36,
+            "text": " Birthday is the best time of the year!",
+            "tokens": [
+                50364,
+                29236,
+                307,
+                264,
+                1151,
+                565,
+                295,
+                264,
+                1064,
+                0,
+                50532
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.19091938387963078,
+            "compression_ratio": 1.5572139303482586,
+            "no_speech_prob": 0.16894210875034332,
+            "words": [
+                {
+                    "word": " Birthday",
+                    "start": 0.0,
+                    "end": 0.42,
+                    "probability": 0.6782008409500122
+                },
+                {
+                    "word": " is",
+                    "start": 0.42,
+                    "end": 0.82,
+                    "probability": 0.9876459240913391
+                },
+                {
+                    "word": " the",
+                    "start": 0.82,
+                    "end": 1.0,
+                    "probability": 0.9934768080711365
+                },
+                {
+                    "word": " best",
+                    "start": 1.0,
+                    "end": 1.44,
+                    "probability": 0.9713627696037292
+                },
+                {
+                    "word": " time",
+                    "start": 1.44,
+                    "end": 1.68,
+                    "probability": 0.9922544956207275
+                },
+                {
+                    "word": " of",
+                    "start": 1.68,
+                    "end": 1.86,
+                    "probability": 0.9983012676239014
+                },
+                {
+                    "word": " the",
+                    "start": 1.86,
+                    "end": 1.98,
+                    "probability": 0.9936315417289734
+                },
+                {
+                    "word": " year!",
+                    "start": 1.98,
+                    "end": 2.36,
+                    "probability": 0.9815561771392822
+                }
+            ]
+        },
+        {
+            "id": 1,
+            "seek": 0,
+            "start": 3.519999999999997,
+            "end": 7.7,
+            "text": " Dearest Purushotam, here is wishing you a very happy birthday.",
+            "tokens": [
+                50532,
+                1346,
+                17363,
+                14682,
+                1498,
+                310,
+                335,
+                11,
+                510,
+                307,
+                30049,
+                291,
+                257,
+                588,
+                2055,
+                6154,
+                13,
+                50784	
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.19091938387963078,
+            "compression_ratio": 1.5572139303482586,
+            "no_speech_prob": 0.16894210875034332,
+            "words": [
+                {
+                    "word": " Dearest",
+                    "start": 3.519999999999997,
+                    "end": 4.119999999999998,
+                    "probability": 0.7568804025650024
+                },
+                {
+                    "word": " Purushotam,",
+                    "start": 4.119999999999998,
+                    "end": 4.72,
+                    "probability": 0.7415055632591248
+                },
+                {
+                    "word": " here",
+                    "start": 5.34,
+                    "end": 5.5,
+                    "probability": 0.8532536625862122
+                },
+                {
+                    "word": " is",
+                    "start": 5.5,
+                    "end": 5.64,
+                    "probability": 0.7317864894866943
+                },
+                {
+                    "word": " wishing",
+                    "start": 5.64,
+                    "end": 5.92,
+                    "probability": 0.9602962136268616
+                },
+                {
+                    "word": " you",
+                    "start": 5.92,
+                    "end": 6.16,
+                    "probability": 0.9893432855606079
+                },
+                {
+                    "word": " a",
+                    "start": 6.16,
+                    "end": 6.38,
+                    "probability": 0.9713109135627747
+                },
+                {
+                    "word": " very",
+                    "start": 6.38,
+                    "end": 6.8,
+                    "probability": 0.9732863306999207
+                },
+                {
+                    "word": " happy",
+                    "start": 6.8,
+                    "end": 7.16,
+                    "probability": 0.9106254577636719
+                },
+                {
+                    "word": " birthday.",
+                    "start": 7.16,
+                    "end": 7.7,
+                    "probability": 0.8442293405532837
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "seek": 0,
+            "start": 8.38,
+            "end": 10.98,
+            "text": " May this day bring all the joys in your life.",
+            "tokens": [
+                50784,
+                1891,
+                341,
+                786,
+                1565,
+                439,
+                264,
+                1488,
+                749,
+                294,
+                428,
+                993,
+                13,
+                50936
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.19091938387963078,
+            "compression_ratio": 1.5572139303482586,
+            "no_speech_prob": 0.16894210875034332,
+            "words": [
+                {
+                    "word": " May",
+                    "start": 8.38,
+                    "end": 8.64,
+                    "probability": 0.9881216287612915
+                },
+                {
+                    "word": " this",
+                    "start": 8.64,
+                    "end": 8.86,
+                    "probability": 0.9940663576126099
+                },
+                {
+                    "word": " day",
+                    "start": 8.86,
+                    "end": 9.06,
+                    "probability": 0.9978669285774231
+                },
+                {
+                    "word": " bring",
+                    "start": 9.06,
+                    "end": 9.32,
+                    "probability": 0.9969786405563354
+                },
+                {
+                    "word": " all",
+                    "start": 9.32,
+                    "end": 9.7,
+                    "probability": 0.980828583240509
+                },
+                {
+                    "word": " the",
+                    "start": 9.7,
+                    "end": 9.88,
+                    "probability": 0.992241382598877
+                },
+                {
+                    "word": " joys",
+                    "start": 9.88,
+                    "end": 10.28,
+                    "probability": 0.9662368893623352
+                },
+                {
+                    "word": " in",
+                    "start": 10.28,
+                    "end": 10.42,
+                    "probability": 0.9979584217071533
+                },
+                {
+                    "word": " your",
+                    "start": 10.42,
+                    "end": 10.58,
+                    "probability": 0.9954865574836731
+                },
+                {
+                    "word": " life.",
+                    "start": 10.58,
+                    "end": 10.98,
+                    "probability": 0.9987019300460815
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "seek": 0,
+            "start": 11.56,
+            "end": 14.18,
+            "text": " May God shower the choicest blessings on you today.",
+            "tokens": [
+                50936,
+                1891,
+                1265,
+                10128,
+                264,
+                1586,
+                299,
+                377,
+                19296,
+                322,
+                291,
+                965,
+                13,
+                51116
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.19091938387963078,
+            "compression_ratio": 1.5572139303482586,
+            "no_speech_prob": 0.16894210875034332,
+            "words": [
+                {
+                    "word": " May",
+                    "start": 11.56,
+                    "end": 11.64,
+                    "probability": 0.9972597360610962
+                },
+                {
+                    "word": " God",
+                    "start": 11.64,
+                    "end": 11.88,
+                    "probability": 0.9488615393638611
+                },
+                {
+                    "word": " shower",
+                    "start": 11.88,
+                    "end": 12.26,
+                    "probability": 0.984175980091095
+                },
+                {
+                    "word": " the",
+                    "start": 12.26,
+                    "end": 12.5,
+                    "probability": 0.9956356883049011
+                },
+                {
+                    "word": " choicest",
+                    "start": 12.5,
+                    "end": 13.12,
+                    "probability": 0.7972845435142517
+                },
+                {
+                    "word": " blessings",
+                    "start": 13.12,
+                    "end": 13.38,
+                    "probability": 0.9948729872703552
+                },
+                {
+                    "word": " on",
+                    "start": 13.38,
+                    "end": 13.76,
+                    "probability": 0.9908106327056885
+                },
+                {
+                    "word": " you",
+                    "start": 13.76,
+                    "end": 13.92,
+                    "probability": 0.994929313659668
+                },
+                {
+                    "word": " today.",
+                    "start": 13.92,
+                    "end": 14.18,
+                    "probability": 0.9917786717414856
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "seek": 0,
+            "start": 15.02,
+            "end": 17.68,
+            "text": " Wishing you a year full of good health and wealth.",
+            "tokens": [
+                51116,
+                343,
+                3807,
+                291,
+                257,
+                1064,
+                1577,
+                295,
+                665,
+                1585,
+                293,
+                7203,
+                13,
+                51284
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.19091938387963078,
+            "compression_ratio": 1.5572139303482586,
+            "no_speech_prob": 0.16894210875034332,
+            "words": [
+                {
+                    "word": " Wishing",
+                    "start": 15.02,
+                    "end": 15.36,
+                    "probability": 0.9576720893383026
+                },
+                {
+                    "word": " you",
+                    "start": 15.36,
+                    "end": 15.66,
+                    "probability": 0.9973817467689514
+                },
+                {
+                    "word": " a",
+                    "start": 15.66,
+                    "end": 15.84,
+                    "probability": 0.9950973391532898
+                },
+                {
+                    "word": " year",
+                    "start": 15.84,
+                    "end": 16.1,
+                    "probability": 0.9624353051185608
+                },
+                {
+                    "word": " full",
+                    "start": 16.1,
+                    "end": 16.36,
+                    "probability": 0.9908429384231567
+                },
+                {
+                    "word": " of",
+                    "start": 16.36,
+                    "end": 16.5,
+                    "probability": 0.996600329875946
+                },
+                {
+                    "word": " good",
+                    "start": 16.5,
+                    "end": 16.66,
+                    "probability": 0.9929363131523132
+                },
+                {
+                    "word": " health",
+                    "start": 16.66,
+                    "end": 17.04,
+                    "probability": 0.9945940375328064
+                },
+                {
+                    "word": " and",
+                    "start": 17.04,
+                    "end": 17.32,
+                    "probability": 0.9920587539672852
+                },
+                {
+                    "word": " wealth.",
+                    "start": 17.32,
+                    "end": 17.68,
+                    "probability": 0.9978280663490295
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "seek": 0,
+            "start": 18.38,
+            "end": 24.34,
+            "text": " On behalf of PUCSD, we, here is a special offer for you today.",
+            "tokens": [
+                51284,
+                1282,
+                9490,
+                295,
+                44098,
+                26283,
+                35,
+                11,
+                321,
+                11,
+                510,
+                307,
+                257,
+                2121,
+                2626,
+                337,
+                291,
+                965,
+                13,
+                51616
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.19091938387963078,
+            "compression_ratio": 1.5572139303482586,
+            "no_speech_prob": 0.16894210875034332,
+            "words": [
+                {
+                    "word": " On",
+                    "start": 18.38,
+                    "end": 18.66,
+                    "probability": 0.9880401492118835
+                },
+                {
+                    "word": " behalf",
+                    "start": 18.66,
+                    "end": 18.96,
+                    "probability": 0.9998111128807068
+                },
+                {
+                    "word": " of",
+                    "start": 18.96,
+                    "end": 19.3,
+                    "probability": 0.9980463981628418
+                },
+                {
+                    "word": " PUCSD,",
+                    "start": 19.3,
+                    "end": 20.94,
+                    "probability": 0.6360454062620798
+                },
+                {
+                    "word": " we,",
+                    "start": 21.6,
+                    "end": 21.76,
+                    "probability": 0.8996475338935852
+                },
+                {
+                    "word": " here",
+                    "start": 22.16,
+                    "end": 22.5,
+                    "probability": 0.9952607750892639
+                },
+                {
+                    "word": " is",
+                    "start": 22.5,
+                    "end": 22.66,
+                    "probability": 0.982163667678833
+                },
+                {
+                    "word": " a",
+                    "start": 22.66,
+                    "end": 22.74,
+                    "probability": 0.9937758445739746
+                },
+                {
+                    "word": " special",
+                    "start": 22.74,
+                    "end": 23.2,
+                    "probability": 0.9931701421737671
+                },
+                {
+                    "word": " offer",
+                    "start": 23.2,
+                    "end": 23.56,
+                    "probability": 0.9990899562835693
+                },
+                {
+                    "word": " for",
+                    "start": 23.56,
+                    "end": 23.82,
+                    "probability": 0.9977858066558838
+                },
+                {
+                    "word": " you",
+                    "start": 23.82,
+                    "end": 24.02,
+                    "probability": 0.9980417490005493
+                },
+                {
+                    "word": " today.",
+                    "start": 24.02,
+                    "end": 24.34,
+                    "probability": 0.9928197264671326
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "seek": 2434,
+            "start": 25.06,
+            "end": 31.12,
+            "text": " Enroll for a two-month AI course today and avail around 25% discount on the fees.",
+            "tokens": [
+                50400,
+                2193,
+                3970,
+                337,
+                257,
+                732,
+                12,
+                23534,
+                7318,
+                1164,
+                965,
+                293,
+                2327,
+                926,
+                3552,
+                4,
+                11635,
+                322,
+                264,
+                13370,
+                13,
+                50696
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.376227532663653,
+            "compression_ratio": 1.0576923076923077,
+            "no_speech_prob": 0.7127066850662231,
+            "words": [
+                {
+                    "word": " Enroll",
+                    "start": 25.06,
+                    "end": 25.48,
+                    "probability": 0.4826739472337067
+                },
+                {
+                    "word": " for",
+                    "start": 25.48,
+                    "end": 25.8,
+                    "probability": 0.98087477684021
+                },
+                {
+                    "word": " a",
+                    "start": 25.8,
+                    "end": 25.92,
+                    "probability": 0.962108850479126
+                },
+                {
+                    "word": " two",
+                    "start": 25.92,
+                    "end": 26.14,
+                    "probability": 0.5536792874336243
+                },
+                {
+                    "word": "-month",
+                    "start": 26.14,
+                    "end": 26.38,
+                    "probability": 0.8375750780105591
+                },
+                {
+                    "word": " AI",
+                    "start": 26.38,
+                    "end": 26.7,
+                    "probability": 0.8973731994628906
+                },
+                {
+                    "word": " course",
+                    "start": 26.7,
+                    "end": 27.16,
+                    "probability": 0.9858577251434326
+                },
+                {
+                    "word": " today",
+                    "start": 27.16,
+                    "end": 27.5,
+                    "probability": 0.9898566007614136
+                },
+                {
+                    "word": " and",
+                    "start": 27.5,
+                    "end": 28.08,
+                    "probability": 0.6686921119689941
+                },
+                {
+                    "word": " avail",
+                    "start": 28.08,
+                    "end": 28.3,
+                    "probability": 0.7276846766471863
+                },
+                {
+                    "word": " around",
+                    "start": 28.3,
+                    "end": 28.76,
+                    "probability": 0.9476596117019653
+                },
+                {
+                    "word": " 25",
+                    "start": 28.76,
+                    "end": 29.42,
+                    "probability": 0.9611324071884155
+                },
+                {
+                    "word": "%",
+                    "start": 29.42,
+                    "end": 29.8,
+                    "probability": 0.8992909789085388
+                },
+                {
+                    "word": " discount",
+                    "start": 29.8,
+                    "end": 30.26,
+                    "probability": 0.9930874705314636
+                },
+                {
+                    "word": " on",
+                    "start": 30.26,
+                    "end": 30.58,
+                    "probability": 0.9946627616882324
+                },
+                {
+                    "word": " the",
+                    "start": 30.58,
+                    "end": 30.68,
+                    "probability": 0.9905226826667786
+                },
+                {
+                    "word": " fees.",
+                    "start": 30.68,
+                    "end": 31.12,
+                    "probability": 0.9681728482246399
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "seek": 2434,
+            "start": 31.34,
+            "end": 33.38,
+            "text": " Keep learning. Stay blessed.",
+            "tokens": [
+                50732,
+                5527,
+                2539,
+                13,
+                8691,
+                12351,
+                13,
+                50828
+            ],
+            "temperature": 0.0,
+            "avg_logprob": -0.376227532663653,
+            "compression_ratio": 1.0576923076923077,
+            "no_speech_prob": 0.7127066850662231,
+            "words": [
+                {
+                    "word": " Keep",
+                    "start": 31.34,
+                    "end": 31.92,
+                    "probability": 0.9778702259063721
+                },
+                {
+                    "word": " learning.",
+                    "start": 31.92,
+                    "end": 32.28,
+                    "probability": 0.9854986667633057
+                },
+                {
+                    "word": " Stay",
+                    "start": 32.78,
+                    "end": 33.06,
+                    "probability": 0.9854744672775269
+                },
+                {
+                    "word": " blessed.",
+                    "start": 33.06,
+                    "end": 33.38,
+                    "probability": 0.908314049243927
+                }
+            ]
+        }
+    ],
+    "language": "en"
+}
